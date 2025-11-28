@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "Projeto Final",
+    "slug": "projetofinal",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#007AFF"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#007AFF"
+      }
+    },
+    "plugins": [
+      "expo-sqlite"
+    ]
+  }
+}
